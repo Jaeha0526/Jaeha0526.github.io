@@ -308,6 +308,7 @@ collections:
 # ----------------------------------------------------------------------------------------
 
 exclude:
+  - CLAUDE.md          # dev notes; jekyll-optional-front-matter would publish it otherwise
   - .jekyll-cache
   - .sass-cache
   - .ruby-lsp
